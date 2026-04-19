@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Full Shine Automotive Detailing | Premium Car Care Hamilton</title>
+    <!-- Google Fonts & Simple CSS Reset -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+            color: #1e2a3e;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 1.5rem;
+        }
+
+        /* Header / Hero */
+        .hero {
+            background: linear-gradient(135deg, #0b1c2c 0%, #13293d 100%);
+            color: white;
+            border-radius: 2rem;
+            padding: 2.5rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.2);
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(4px);
+            padding: 0.4rem 1rem;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 1.2rem;
+        }
+
+        .star-gold {
+            color: #ffb83b;
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero .tagline {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 1.8rem;
+            max-width: 600px;
+        }
+
+        .cta-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: white;
+            color: #13293d;
+            padding: 0.8rem 1.8rem;
+            border-radius: 60px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: 0.2s;
+            border: none;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: #f5b042;
+            color: #0f1f2c;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .btn-primary:hover {
+            background: #ffc25e;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-light {
+            background: transparent;
+            border: 1.5px solid rgba(255,255,255,0.5);
+            color: white;
+        }
+
+        .btn-outline-light:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: white;
+        }
+
+        /* stats row */
+        .stats-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.2rem 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .rating-box {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .rating-number {
+            font-size: 2rem;
+            font-weight: 800;
+        }
+
+        .stars {
+            color: #ffb83b;
+            font-size: 1.2rem;
+        }
+
+        .reviews-count {
+            color: #4b5563;
+        }
+
+        .info-chip {
+            display: flex;
+            gap: 0.8rem;
+            flex-wrap: wrap;
+        }
+
+        .chip {
+            background: #eef2f6;
+            padding: 0.4rem 1rem;
+            border-radius: 30px;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        /* section titles */
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.3px;
+            border-left: 5px solid #f5b042;
+            padding-left: 1rem;
+        }
+
+        /* services grid */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 1.2rem;
+            margin-bottom: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 1.2rem;
+            padding: 1.2rem 1.2rem;
+            transition: 0.2s;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+            border: 1px solid #e9edf2;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .service-card:hover {
+            border-color: #f5b042;
+            transform: translateY(-3px);
+            box-shadow: 0 12px 20px -10px rgba(0,0,0,0.1);
+        }
+
+        .service-icon {
+            font-size: 1.8rem;
+        }
+
+        /* map + contact */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .contact-card, .map-card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 1.5rem;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            border: 1px solid #eef2f8;
+        }
+
+        .contact-detail {
+            margin: 1.2rem 0;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            font-size: 1.1rem;
+        }
+
+        .phone-link {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #1e2a3e;
+            text-decoration: none;
+            background: #f0f4f9;
+            padding: 0.5rem 1rem;
+            border-radius: 60px;
+            display: inline-block;
+        }
+
+        .map-placeholder {
+            background: #e9edf2;
+            height: 220px;
+            border-radius: 1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            font-size: 0.9rem;
+            color: #2c3e4e;
+            margin-top: 0.8rem;
+            background-image: url('https://placehold.co/600x300/eef2f6/5a6c7d?text=49+Mahana+Road+Map');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .real-map {
+            width: 100%;
+            height: 240px;
+            border-radius: 1rem;
+            border: 0;
+            margin-top: 0.8rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0 1rem;
+            color: #5a6e7c;
+            font-size: 0.85rem;
+            border-top: 1px solid #e2e8f0;
+            margin-top: 2rem;
+        }
+
+        @media (max-width: 750px) {
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .container {
+                padding: 1rem;
+            }
+        }
+
+        .opening {
+            background: #eef6f0;
+            border-radius: 1rem;
+            padding: 0.8rem 1rem;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <!-- Hero section -->
+    <div class="hero">
+        <div class="badge">
+            ⭐ Google Rating 5.0 · Premium Detailing
+        </div>
+        <h1>Full Shine <br>Automotive Detailing</h1>
+        <div class="tagline">Hamilton's trusted experts — from ceramic coating to swirl removal. Your car deserves the full shine experience.</div>
+        <div class="cta-buttons">
+            <a href="tel:0273568799" class="btn btn-primary">📞 Call 027 356 8799</a>
+            <a href="#map-section" class="btn btn-outline-light">📍 Get directions</a>
+        </div>
+    </div>
+
+    <!-- stats & quick info -->
+    <div class="stats-row">
+        <div class="rating-box">
+            <div class="rating-number">5.0</div>
+            <div>
+                <div class="stars">★★★★★</div>
+                <div class="reviews-count">8 reviews · Google</div>
+            </div>
+        </div>
+        <div class="info-chip">
+            <span class="chip">🚗 10+ years experience</span>
+            <span class="chip">✨ Ceramic Pro certified</span>
+            <span class="chip">🧼 Eco-friendly products</span>
+        </div>
+    </div>
+
+    <!-- Services section (full list from your description) -->
+    <div>
+        <h2 class="section-title">✨ Premium services we offer</h2>
+        <div class="services-grid">
+            <div class="service-card"><span class="service-icon">🧽</span> Auto detailing</div>
+            <div class="service-card"><span class="service-icon">✨</span> Car waxing</div>
+            <div class="service-card"><span class="service-icon">🧴</span> Clay bar treatment</div>
+            <div class="service-card"><span class="service-icon">🔧</span> Engine detailing</div>
+            <div class="service-card"><span class="service-icon">💨</span> Exhaust tip polishing</div>
+            <div class="service-card"><span class="service-icon">🚿</span> Full body wash</div>
+            <div class="service-card"><span class="service-icon">💡</span> Headlight polishing</div>
+            <div class="service-card"><span class="service-icon">🎨</span> Paint repair</div>
+            <div class="service-card"><span class="service-icon">🪑</span> Seat shampooing</div>
+            <div class="service-card"><span class="service-icon">🧹</span> Vehicle interior vacuuming</div>
+            <div class="service-card"><span class="service-icon">🛞</span> Wheel washing</div>
+            <div class="service-card"><span class="service-icon">🔍</span> Paint correction</div>
+            <div class="service-card"><span class="service-icon">💎</span> Ceramic coating</div>
+            <div class="service-card"><span class="service-icon">🌀</span> Swirl removal</div>
+            <div class="service-card"><span class="service-icon">🧼</span> Car wash & valet</div>
+        </div>
+    </div>
+
+    <!-- location + contact & map -->
+    <div id="map-section">
+        <h2 class="section-title">📍 Visit our workshop</h2>
+        <div class="info-grid">
+            <div class="contact-card">
+                <h3 style="margin-bottom: 0.5rem;">📞 Book your detail</h3>
+                <div class="contact-detail">
+                    <span>📱</span> <a href="tel:0273568799" class="phone-link">027 356 8799</a>
+                </div>
+                <div class="contact-detail">
+                    <span>📍</span> 49 Mahana Road, Te Rapa, Hamilton 3200
+                </div>
+                <div class="contact-detail">
+                    <span>⏰</span> Closed · Opens Monday 8:30 am
+                </div>
+                <div class="opening">
+                    🕘 <strong>Opening hours:</strong> Mon–Fri 8:30am – 5:00pm · Sat 9am – 2pm · Sunday closed
+                </div>
+                <div style="margin-top: 1.2rem;">
+                    <a href="https://maps.google.com/?q=49+Mahana+Road,+Te+Rapa,+Hamilton+3200" target="_blank" class="btn btn-primary" style="background:#2c3e4e; color:white;">🗺️ Open in Google Maps</a>
+                </div>
+            </div>
+            <div class="map-card">
+                <h3 style="margin-bottom: 0.8rem;">Interactive map</h3>
+                <!-- Live embedded map using Google Maps iframe (static but accurate) -->
+                <iframe class="real-map" 
+                        src="https://maps.google.com/maps?q=49%20Mahana%20Road%20Te%20Rapa%20Hamilton%203200&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <p style="font-size:0.75rem; margin-top: 0.5rem; color:#4b5563;">49 Mahana Road, Te Rapa, Hamilton 3200</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Why choose us + reviews highlight -->
+    <div style="background: #ffffff; border-radius: 1.5rem; padding: 1.5rem; margin: 2rem 0; border: 1px solid #eef2f8;">
+        <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+            <div>
+                <div style="font-size: 2rem; font-weight: 800;">5.0 <span style="font-size:1rem;">★</span></div>
+                <div style="font-weight: 600;">“Flawless finish every time”</div>
+                <p style="margin-top: 0.5rem; max-width: 400px;">Based on 8 verified Google reviews — our customers love the attention to detail and premium ceramic coating results.</p>
+            </div>
+            <div style="background:#f9fafb; border-radius: 1rem; padding: 1rem;">
+                <div style="font-style: italic;">“Full Shine brought my paint back to life! Swirl removal and ceramic coating are next level. Highly recommend.”</div>
+                <div style="margin-top: 0.5rem;">— Liam, Hamilton</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- extra detailing services mention (engine, exhaust, etc) -->
+    <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; background: #eef2f8; border-radius: 1.2rem; padding: 1.2rem 1.5rem;">
+        <div><strong>✔️ Paint correction & swirl removal</strong></div>
+        <div><strong>✔️ Ceramic coating up to 5 years</strong></div>
+        <div><strong>✔️ Headlight restoration</strong></div>
+        <div><strong>✔️ Interior deep cleaning</strong></div>
+    </div>
+
+    <footer>
+        <p>© 2025 Full Shine Automotive Detailing — 49 Mahana Road, Te Rapa, Hamilton 3200</p>
+        <p style="margin-top: 0.5rem;">📞 <a href="tel:0273568799" style="color:#1e2a3e; text-decoration:none; font-weight:500;">027 356 8799</a> | Closed today · Opens Monday 8:30am</p>
+        <p style="margin-top: 0.5rem; font-size:0.7rem;">Car detailing · Ceramic coating specialists · Hamilton’s premium auto spa</p>
+    </footer>
+</div>
+
+<!-- optional smooth scroll for direction button -->
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            const href = this.getAttribute('href');
+            if(href === "#" || href === "") return;
+            const target = document.querySelector(href);
+            if(target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth' });
+            }
+        });
+    });
+</script>
+</body>
+</html>
